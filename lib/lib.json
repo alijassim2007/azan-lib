@@ -2,30 +2,6 @@
  "contact": "https://linktr.ee/_530a",
  "items": [
   {
-   "id": "tpl-night",
-   "type": "template",
-   "name": "ليلي ذهبي",
-   "desc": "تصميم 4 بخط كوفي وأرقام ذهبية",
-   "ver": 1,
-   "set": {
-    "design": 4,
-    "fontB": "kufi",
-    "colPt": "#ffd66b"
-   }
-  },
-  {
-   "id": "tpl-green",
-   "type": "template",
-   "name": "أخضر هادئ",
-   "desc": "تصميم 1 بخط نسخ وأرقام خضراء",
-   "ver": 1,
-   "set": {
-    "design": 1,
-    "fontB": "naskh",
-    "colPt": "#2ee27a"
-   }
-  },
-  {
    "id": "had-masjid",
    "type": "hadith",
    "name": "أحاديث عن المسجد والجماعة",
