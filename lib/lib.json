@@ -44,6 +44,21 @@
    "size": 2040447,
    "ver": 1,
    "sha256": "1377771d2a80c66c986277ae7c25fa7c0e1b2cabe051f38398b4b8f33292787e"
+  },
+  {
+   "id": "reg1",
+   "type": "table",
+   "name": "الحجاج",
+   "gov": "صلاح الدين",
+   "keys": [
+    "حجاج"
+   ],
+   "file": "tbl/reg1.pdf",
+   "ver": 1,
+   "size": 1014055,
+   "sha256": "3f4ea72036861b749f7615b3e710a7fa2ab6bb436cd75a39f4cece15a257abe4",
+   "lat": 34.81937,
+   "lng": 43.51925
   }
  ],
  "geo": {
