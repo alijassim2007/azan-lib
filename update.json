@@ -1,7 +1,7 @@
 {
- "versionCode": 46,
- "versionName": "5.12",
- "apk": "https://albotamma-adhan.netlify.app/albotamma.apk",
- "sha256": "",
- "notes": "المكتبة والتحديثات صارت من GitHub ويا Netlify احتياط، وباركود تثبيت التطبيق يتغير من التحكم"
+ "versionCode": 47,
+ "versionName": "5.13",
+ "apk": "https://alijassim2007.github.io/azan-lib/albotamma.apk",
+ "sha256": "e5da1ef4ebf6a147dfe15db2e269822d5d19b9fcbe717fd7454c1b259d47ae1b",
+ "notes": "التطبيق يفتح مباشرة أول ما يشتغل الجهاز بعد الكهرباء"
 }
