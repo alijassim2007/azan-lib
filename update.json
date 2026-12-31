@@ -1,7 +1,7 @@
 {
- "versionCode": 47,
- "versionName": "5.13",
+ "versionCode": 48,
+ "versionName": "5.14",
  "apk": "https://alijassim2007.github.io/azan-lib/albotamma.apk",
- "sha256": "e5da1ef4ebf6a147dfe15db2e269822d5d19b9fcbe717fd7454c1b259d47ae1b",
- "notes": "التطبيق يفتح مباشرة أول ما يشتغل الجهاز بعد الكهرباء"
+ "sha256": "0c7c366c869e31ddb6ea21a88d928965af32f42d5672560d88ecde55328c66e0",
+ "notes": "ألوان اللوحات والأذكار حسب الثيم، والتاريخ الهجري، وتحكم أحسن بشريط الإعلانات"
 }
